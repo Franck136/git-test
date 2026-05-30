@@ -1,0 +1,17 @@
+drop database if exists facturationdb;
+create database facturationdb character set utf8;
+use facturationdb;
+//https://github.com/mtejioni/facturation.git;
+
+create table facture(
+
+idfacture int not null auto_increment,
+reference varchar(128) unique,
+client varchar(128),
+telephone varchar(128),
+produit varchar(128),
+pu decimal,
+qte int,
+datefacture date,
+primary key (idfacture)
+);
